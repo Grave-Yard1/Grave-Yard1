@@ -14,6 +14,6 @@ mostly into web security, android/mobile security, networks, and ctf stuff. i li
 
 ### links
 
-- portfolio: https://portfolio-omega-woad-82.vercel.app
+- portfolio: https://sardar-hammad.vercel.app
 - linkedin: https://www.linkedin.com/in/sardar-hammad-ul-yasin
 - email: hammadyasin069@gmail.com
