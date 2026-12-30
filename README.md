@@ -1,4 +1,4 @@
-### hey, i'm hammad
+### Hey, i'm hammad
 
 cyber security bachelor student at saarland university (saarbrücken, germany).
 
